@@ -1,5 +1,7 @@
 .hyperframes/
 renders/
 rec/
+ref/
+assets/rec/
+out/
 index.html
-out/*.mp4
